@@ -1,0 +1,16 @@
+/*
+!/bot.cjs
+!/commands.cjs
+!/stats.cjs
+!/views.cjs
+!/weekly.cjs
+!/award.cjs
+!/newspaper.cjs
+!/notices.cjs
+!/badge-admin.cjs
+!/test.cjs
+!/.env.example
+!/pnpm-lock.yaml
+!/package.json
+!/README.md
+!/.gitignore

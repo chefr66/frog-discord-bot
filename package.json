@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "start": "node --env-file-if-exists=.env bot.cjs",
+    "test": "node --test test.cjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "discord.js": "^14.28.1"
+  },
+  "private": true
+}
